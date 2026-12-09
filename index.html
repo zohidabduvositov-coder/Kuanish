@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Әдемі — Ханшайым Plaza сауда орталығындағы қыздар мен ұлдарға арналған балалар киім дүкені.">
+<title>Әдемі | Балалар киімі</title>
+<style>
+:root{--ink:#342d2c;--muted:#786e6b;--pink:#e9b8bd;--rose:#a95f6a;--cream:#fff9f5;--peach:#f7e7df;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream)}
+header{position:sticky;top:0;z-index:5;background:#fffdfbE8;backdrop-filter:blur(10px);border-bottom:1px solid #f0e4df}
+.nav{max-width:1120px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:Georgia,serif;font-size:30px;color:var(--rose);font-weight:bold;letter-spacing:.5px}
+nav{display:flex;gap:24px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:14px}nav a:hover{color:var(--rose)}
+.hero{max-width:1120px;margin:auto;padding:72px 24px 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.eyebrow{color:var(--rose);font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:bold}
+h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,68px);line-height:1.05;margin:16px 0}
+.hero p{font-size:18px;line-height:1.7;color:var(--muted);max-width:500px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:14px}
+.primary{background:var(--rose);color:white}.secondary{border:1px solid var(--rose);color:var(--rose)}
+.hero-art{min-height:360px;border-radius:48% 48% 22px 22px;background:linear-gradient(145deg,#f4dadd,#f8e9df 55%,#ead7c8);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;background:#ffffff55}
+.hero-art:before{width:260px;height:260px;top:-90px;right:-55px}.hero-art:after{width:180px;height:180px;bottom:-65px;left:-45px}
+.hanger{font-size:125px;filter:drop-shadow(0 12px 8px #9a777755);z-index:1}
+.art-caption{position:absolute;bottom:25px;z-index:2;background:#fffdf0d9;padding:12px 20px;border-radius:30px;font-family:Georgia,serif;font-size:18px}
+section{padding:64px 24px}.wrap{max-width:1120px;margin:auto}.section-head{text-align:center;margin-bottom:34px}
+h2{font-family:Georgia,serif;font-size:38px;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:white;border-radius:22px;overflow:hidden;box-shadow:0 8px 28px #6c4d3d0c}
+.card-visual{height:220px;display:flex;align-items:center;justify-content:center;font-size:76px}
+.girls{background:linear-gradient(135deg,#f8dfe3,#f9eee9)}.boys{background:linear-gradient(135deg,#dce9ef,#edf1ec)}
+.card-body{padding:22px}.card h3{font-family:Georgia,serif;font-size:25px;margin:0 0 8px}.card p{color:var(--muted);line-height:1.6;margin:0}
+.about{background:var(--peach)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-note{background:#fffaf7;padding:30px;border-radius:24px;font-family:Georgia,serif;font-size:25px;line-height:1.45;color:var(--rose)}
+.about-copy p{color:var(--muted);line-height:1.8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact-item{background:white;border:1px solid #f0e4df;border-radius:18px;padding:24px}
+.contact-item strong{display:block;margin-bottom:8px;color:var(--rose)}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:13px;border-top:1px solid #f0e4df}
+@media(max-width:700px){.nav{align-items:flex-start;flex-direction:column}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:260px}.cards,.about-grid,.contact-grid{grid-template-columns:1fr}nav{gap:14px}.card-visual{height:180px}section{padding:48px 20px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">Әдемі</div><nav><a href="#home">Басты бет</a><a href="#catalog">Каталог</a><a href="#about">Біз туралы</a><a href="#contact">Байланыс</a></nav></div></header>
+<main>
+<section class="hero" id="home">
+<div><div class="eyebrow">Ханшайым Plaza · Балалар сәні</div><h1>Кішкентай сәнқойларға — үлкен махаббатпен</h1>
+<p>«Әдемі» балалар киім дүкені. Қыздар мен ұлдарға арналған әдемі, жайлы және күнделікті киім үлгілерін бізден табыңыз.</p>
+<div class="actions"><a class="btn primary" href="#catalog">Каталогты көру</a><a class="btn secondary" href="#contact">Бізді табу</a></div></div>
+<div class="hero-art"><div class="hanger">🧸</div><div class="art-caption">Әр балаға — өз стилі</div></div>
+</section>
+<section id="catalog"><div class="wrap"><div class="section-head"><div class="eyebrow">Біздің топтамалар</div><h2>Балаларға арналған киімдер</h2><p>Қыздар мен ұлдарға арналған таңдаулы үлгілер</p></div>
+<div class="cards">
+<article class="card"><div class="card-visual girls">🎀 👗 🌸</div><div class="card-body"><h3>Қыздарға арналған</h3><p>Көйлектер, жиынтықтар, жейделер және күнделікті сәнді киімдер.</p></div></article>
+<article class="card"><div class="card-visual boys">🧢 👕 🧸</div><div class="card-body"><h3>Ұлдарға арналған</h3><p>Футболкалар, шалбарлар, спорттық киімдер және ыңғайлы жиынтықтар.</p></div></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-note">«Әдемі» — балаңыздың жайлылығы мен әдемі стилі үйлескен орын.</div><div class="about-copy"><div class="eyebrow">Біз туралы</div><h2>Әдемі дүкеніне қош келдіңіз!</h2><p>Біз қыздар мен ұлдарға арналған балалар киімдерін ұсынамыз. Мақсатымыз — әр балаға жарасымды, ыңғайлы киім таңдауға көмектесу.</p><p>Дүкеніміз Ханшайым Plaza сауда орталығында орналасқан. Келіп, топтамамызбен танысыңыз!</p></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Келіп көріңіз</div><h2>Байланыс және мекенжай</h2><p>Сізді «Әдемі» дүкенінде күтеміз!</p></div>
+<div class="contact-grid"><div class="contact-item"><strong>Дүкен</strong>«Әдемі» балалар киім дүкені</div><div class="contact-item"><strong>Орналасқан жері</strong>Ханшайым Plaza сауда орталығы</div><div class="contact-item"><strong>Мекенжайы</strong>Саттарханов көшесі, 25</div><div class="contact-item"><strong>Тауарлар</strong>Қыздар мен ұлдарға арналған балалар киімдері</div></div>
+<p style="text-align:center;margin-top:26px"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ханшайым+Plaza+Саттарханов+25">Картадан мекенжайды ашу</a></p>
+</div></section>
+</main>
+<footer>© 2026 «Әдемі» балалар киім дүкені · Ханшайым Plaza</footer>
+</body></html>
